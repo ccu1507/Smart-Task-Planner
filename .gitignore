@@ -1,0 +1,15 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
